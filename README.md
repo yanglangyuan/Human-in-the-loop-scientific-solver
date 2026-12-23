@@ -1,6 +1,6 @@
-# Hilss
+# Human-in-the-loop-scientific-solver
 
-**Human-in-the-loop-scientific-solver** is a Codex skill for exploring scientific questions, checking mathematical arguments and testing proposed solutions. It works in the researcher's language.
+**Hilss** is a Codex skill for exploring scientific questions, checking mathematical arguments and testing proposed solutions. It works in the researcher's language.
 
 ## Try a question
 
@@ -15,13 +15,13 @@ Clone into your personal Codex skills directory. Choose the command for your she
 **PowerShell**
 
 ```powershell
-git clone https://github.com/yanglangyuan/hilss.git "$HOME/.codex/skills/hilss"
+git clone https://github.com/yanglangyuan/Human-in-the-loop-scientific-solver.git "$HOME/.codex/skills/hilss"
 ```
 
 **macOS or Linux**
 
 ```sh
-git clone https://github.com/yanglangyuan/hilss.git ~/.codex/skills/hilss
+git clone https://github.com/yanglangyuan/Human-in-the-loop-scientific-solver.git ~/.codex/skills/hilss
 ```
 
 Start a new Codex session and type `$hilss` with your question. You can also address it by name with `Hilss`. If you installed by cloning, update with `git pull --ff-only` from the cloned directory.
