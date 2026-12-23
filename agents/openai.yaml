@@ -1,0 +1,6 @@
+interface:
+  display_name: "Human-in-the-loop-scientific-solver (Hilss)"
+  short_description: "Develop rival hypotheses and test scientific claims"
+  default_prompt: "Use $hilss to compare explanations for my research problem and design a test that can distinguish them."
+policy:
+  allow_implicit_invocation: true
